@@ -1,0 +1,6 @@
+data,descricao,valor,tipo
+2023-10-01,Receita de Venda de Software,6000.00,credito
+2023-10-02,Pagamento AWS,150.50,debito
+2023-10-05,Receita Consultoria,3200.00,credito
+2023-10-10,Compra Café,504.00,debito
+2023-10-15,Receita Manutenção,1500.00,credito

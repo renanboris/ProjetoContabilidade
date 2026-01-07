@@ -1,0 +1,1 @@
+#Configurações: caminhos, connection string e outras constantes
